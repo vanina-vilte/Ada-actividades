@@ -1,0 +1,29 @@
+Respondan estas preguntas basándose en lo que hicieron y lo que vimos en la teoría:
+1. La Sintaxis (La forma de escribir): Vimos que C es un lenguaje "Estructurado" y de
+"Bajo/Medio Nivel". ¿Cómo notaron eso al escribir el código? ¿Qué diferencias de
+"burocracia" (cantidad de líneas para hacer lo mismo) encontraron entre C y JS?
+2. El Archivo Guardado: Guardaron uno como .c y otro como .js. Si quisieran
+ejecutar el archivo de C, ¿podrían hacerlo directamente o necesitarían un paso
+previo (un "traductor de libros")? Recuerden el concepto de Compilador.
+3. La Ejecución: Sabemos que JavaScript es un lenguaje Interpretado. Si escribieran
+mal una palabra en JavaScript, ¿cuándo se darían cuenta: antes de empezar o justo
+en el momento que el programa intenta leer esa línea?
+4. Observación: Miren el código Lenguaje C. ¿Les parece fácil de leer? ¿Entienden
+todas las palabras? (Fíjense en #include, int, return). Si no las entienden
+busquen para que sirve cada palabra reservada.
+
+1) Al escribir el código, noté claramente que C es mucho más rígido y estructurado. La diferencia fue enorme:
+    * En JavaScript fui directo al grano; con una sola línea de código (console.log) ya estaba imprimiendo el mensaje.
+    * En cambio, en C tuve que escribir 5 líneas para lograr el mismo resultado. Se armar toda la estructura previa (#include, declarar el main, poner llaves, etc.) antes de poder decir "Hola Mundo".
+   Ahí se nota que es de más bajo nivel porque tengo que ocuparme de detalles técnicos que JS resuelve solo.
+
+2) Si quisiera ejecutar el archivo saludo.c, no podría hacerlo directamente. Necesito obligatoriamente un paso previo, usar un Compilador. Como vimos en la teoría, el archivo .c es solo texto que yo entiendo, pero la máquina no.
+   Necesito ese "traductor" que lea todo mi código y genere un nuevo archivo ejecutable para que la computadora pueda correrlo.
+
+3) Si escribiera mal una palabra en JavaScript, me daría cuenta justo en el momento que el programa intenta leer esa línea. Como es un lenguaje Interpretado, el programa podría empezar a funcionar bien y detenerse de golpe recién cuando llegue al error.
+   No me avisa de antemano como lo haría un compilador, sino que va traduciendo instrucción por instrucción en tiempo real.
+
+4) Sinceramente, el código en Lenguaje C no me parece fácil de leer a primera vista, parece más matemático y menos natural que JS. Sobre las palabras reservadas que investigué:
+    * #include : Entendí que sirve para importar la librería estándar de "Input/Output". Sin esto, la computadora no sabría cómo usar el comando printf.
+    * int: Indica que la función principal va a devolver un número entero como resultado.
+    * return 0: Es la forma de decirle al sistema el programa terminó correctamente (devuelve el valor 0).
